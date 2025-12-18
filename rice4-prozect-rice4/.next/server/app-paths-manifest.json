@@ -1,0 +1,21 @@
+{
+  "/admin/page": "app/admin/page.js",
+  "/api/about/route": "app/api/about/route.js",
+  "/api/certificates-section/route": "app/api/certificates-section/route.js",
+  "/api/certificates/route": "app/api/certificates/route.js",
+  "/api/contact-info/route": "app/api/contact-info/route.js",
+  "/api/contact-section/route": "app/api/contact-section/route.js",
+  "/api/gallery/route": "app/api/gallery/route.js",
+  "/api/home/route": "app/api/home/route.js",
+  "/api/partners/route": "app/api/partners/route.js",
+  "/api/products-section/route": "app/api/products-section/route.js",
+  "/api/products/route": "app/api/products/route.js",
+  "/api/seo/route": "app/api/seo/route.js",
+  "/api/social-links/route": "app/api/social-links/route.js",
+  "/api/terms/route": "app/api/terms/route.js",
+  "/api/testimonials-section/route": "app/api/testimonials-section/route.js",
+  "/api/testimonials/route": "app/api/testimonials/route.js",
+  "/api/upload/route": "app/api/upload/route.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/page": "app/page.js"
+}
